@@ -94,6 +94,16 @@ export function HubPage({ locale }: { locale: Locale }) {
           <SwapIcon name="arrow-right-up" size={18} dy={-1} />
         </a>
       </footer>
+      <div className="g-legal" style={{ flexWrap: "wrap", gap: 12, alignItems: "center" }}>
+        <span>Featured on</span>
+        <a href="https://dododirectory.com" target="_blank" rel="noopener"><img src="https://dododirectory.com/badge-light.png" alt="Featured on DodoDirectory" width={200} height={54} /></a>
+        <a href="https://sumodir.com" target="_blank" rel="noopener"><img src="https://sumodir.com/badge.png" alt="Featured on SumoDir" width={200} height={54} /></a>
+        <a href="https://postmake.io" target="_blank"><img src="https://postmake.io/badge-light.svg" alt="Featured on Postmake" width={200} height={54} /></a>
+        <a href="https://saasbison.com" target="_blank"><img src="https://saasbison.com/badge.svg" alt="Featured on SaaSBison" width={200} height={54} /></a>
+        <a href="https://toolindex.net/tools/front-hub?ref=badge" target="_blank" rel="nofollow noopener"><img src="https://toolindex.net/badge/front-hub/medium.svg" alt="Front Hub - Listed on Tool Index" width={200} height={54} /></a>
+        <a href="https://marketingdb.live" target="_blank" rel="noopener"><img src="https://marketingdb.live/badge.svg" alt="Launched on MarketingDB" width={200} height={54} /></a>
+        <a href="https://mydentify.com" target="_blank" rel="noopener"><img src="https://mydentify.com/badge.svg" alt="Featured on MyDentify" width={200} height={54} /></a>
+      </div>
       <div className="g-legal">
         <span>{SITE_NAME}</span>
         <a className="g-legal-by" href={AUTHOR.url} target="_blank" rel="noopener">
